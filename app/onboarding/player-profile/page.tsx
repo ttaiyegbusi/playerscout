@@ -24,7 +24,7 @@ export default function PlayerProfilePage() {
   const handleSubmit = () => {
     // No backend yet — log payload and go to dashboard
     console.log("[Onboarding submit]", data);
-    router.push("/dashboard");
+    router.push("/home");
   };
 
   return (
@@ -127,7 +127,7 @@ export default function PlayerProfilePage() {
         leftActions={
           <button
             type="button"
-            onClick={() => router.push("/dashboard")}
+            onClick={() => router.push("/home")}
             className="text-[14px] text-muted hover:text-white transition-colors"
           >
             Skip
